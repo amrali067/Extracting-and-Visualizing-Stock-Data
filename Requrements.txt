@@ -1,0 +1,8 @@
+The requrements for this project :
+	-numpy
+	-pandas
+	-matplotlib
+	-jupyter
+	-yfinance
+	-requests
+
